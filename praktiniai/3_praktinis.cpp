@@ -3,7 +3,6 @@
 #include <iomanip>
 #include <sstream>
 #include <string>
-#include <limits>
 
 using namespace std;
 
@@ -32,7 +31,7 @@ bool skaitytiDuomenis(string failoPavadinimas, int & n, string kategorija[], str
     }
 
     failas >> n;
-    failas.ignore(numeric_limits<streamsize>::max(), '\n');
+    failas.ignore(1000, '\n');
 
     if (failas.fail() || n < 1 || n > MAX)
     {
