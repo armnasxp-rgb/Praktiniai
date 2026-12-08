@@ -258,12 +258,12 @@ int skaitytiPasirinkima()
         }
 
         cin.clear();
-        cin.ignore(numeric_limits<streamsize>::max(), '\n');
+        cin.ignore(1000, '\n');
 
         return 0;
     }
 
-    cin.ignore(numeric_limits<streamsize>::max(), '\n');
+    cin.ignore(1000, '\n');
 
     return pasirinkimas;
 }
@@ -292,7 +292,7 @@ int skaitytiKategorijosPasirinkima()
             p = 0;
         }
 
-        cin.ignore(numeric_limits<streamsize>::max(), '\n');
+        cin.ignore(1000, '\n');
 
         if (p < 1 || p > 3)
         {
